@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    * {
+      margin: 2px;
+      padding: 2px;
+      background-color: lightsalmon;
+    }
+
+    .bond {
+      height: 100vh;              /* full screen height */
+      display: flex;
+      justify-content: center;    /* horizontal center */
+      align-items: center;        /* vertical center */
+      font-size: 60px;
+    }
+  </style>
+</head>
+<body>
+  <h1 class="bond">1</h1>
+
+  <script>
+    let james = document.querySelector(".bond");
+     window.document.addEventListener("keydown", function(event) {
+      
+      if(event.key==" "){
+        james.innerText="space";
+      }
+      else{
+        james.innerText=event.key;
+      }
+      console.log(event);
+      
+     });
+      
+    
+
+  </script>
+</body>
+</html>
